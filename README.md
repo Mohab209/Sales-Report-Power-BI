@@ -1,5 +1,7 @@
 # Sales Report Dashboard
 
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-1F4E79?style=flat-square)
+
 Power BI report on US sales and profit by segment, region, state, category, ship mode and payment mode.
 
 ![Dashboard preview](images/dashboard.png)
@@ -34,3 +36,9 @@ Power BI · DAX · Data modeling. Filters: Region, and Payment Mode (Cards, COD,
 ## How to open
 
 Download the `.pbix` file and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
+
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
