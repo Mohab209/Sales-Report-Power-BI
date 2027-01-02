@@ -1,61 +1,44 @@
-# Sales-Report-Power-BI
-## 📊 Sales Report Dashboard
+# Sales Report Dashboard
 
-This project presents a comprehensive **Sales Report Dashboard** built to visualize and analyze sales performance across multiple dimensions. It includes interactive charts, filters, and summary panels that help stakeholders make data-driven decisions.
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-1F4E79?style=flat-square)
 
----
+Power BI report on US sales and profit by segment, region, state, category, ship mode and payment mode.
 
-### 📌 Overview
+![Dashboard preview](images/dashboard.png)
 
-The dashboard provides insights into:
+## Headline numbers
 
-- Total Orders: **5901**
-- Total Sales: **$1.57M**
-- Total Profit: **$175.26K**
+| Metric | Value |
+| --- | --- |
+| Orders | 5,901 |
+| Sales | $1.57M |
+| Profit | $175.26K |
 
-It breaks down sales and profit across:
+## Key insights
 
-- Segments (Consumer, Corporate, Home Office)
-- Regions (Central, East, South, West)
-- Payment Methods (Credit Card, Cash, COD)
-- Months and Trends
-- Sub-Categories and Categories
-- States and Ship Modes
+- Consumer is the largest segment (48% of sales).
+- West is the strongest region (33%).
+- Phones, chairs and binders are the top sub-categories.
+- Sales are highest in December.
 
----
+## Tools
 
-### 📈 Visuals Included
+Power BI · DAX · Data modeling. Filters: Region, and Payment Mode (Cards, COD, Online).
 
-| Visualization                        | Description                                      |
-|-------------------------------------|--------------------------------------------------|
-| Sales by Segment                    | Bar chart showing performance by customer type   |
-| Profit by Month                     | Line chart tracking monthly profit trends        |
-| Sales by Region                     | Regional breakdown of total sales                |
-| Sales by Payment Method             | Comparison of payment types                      |
-| Sales by Month                      | Monthly sales trend analysis                     |
-| Sales by Sub-Category               | Detailed view of product sub-categories          |
-| Sales by State                      | US map showing state-wise sales distribution     |
-| Sales by Ship Mode                  | Performance by shipping method                   |
-| Sales by Category                   | Overview of main product categories              |
+## Repository structure
 
----
+```text
+├── dashboard/Sales Project Power BI.pbix
+├── images/dashboard.png
+└── README.md
+```
 
-### 🎛️ Filters
+## How to open
 
-Users can interact with the dashboard using:
-
-- **Region Filter**: Central, East, South, West  
-- **Payment Mode Filter**: Credit Card, Cash, COD, Online  
-
-These filters allow dynamic exploration of the data.
+Download the `.pbix` file and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 
 ---
 
-### 🛠️ Technologies Used
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
 
-- **Power BI** for dashboard design and interactivity  
-- **DAX** for calculated columns and measures  
-- **Data Modeling** for relationships and performance optimization  
-
----
-![Dashboard](Sales.png)
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
